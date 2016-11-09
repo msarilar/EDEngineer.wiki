@@ -20,3 +20,7 @@ The application will interpret that as "remove 20 Nanobreakers from cargo". But 
 You will have to override this value (it will generate a "magic" log for that operation and save it for when you start the application later). Do that for every other commodities, materials and data and you're set.
 
 After that, the software will listen to logs outputted by the game and apply these event logs to the state of your cargo in the context of the application. Since you just fixed your initial state in EDEngineer, it will be synchronized with the state in the game.
+
+## Further technical reading
+
+That technique of logging events mutating a state is called Event Sourcing. It's a design that has tons of advantage but comes with some slight inconveniences (especially if it's introduced midway in your product lifecycle). You can find more about it on the internet, I recommend Jérémie Chassaing [http://thinkbeforecoding.com/](coding's blog).
