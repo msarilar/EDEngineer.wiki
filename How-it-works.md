@@ -1,6 +1,6 @@
 ## The basics
 
-Elite Dangerous outputs "event" logs. There is now way to get the current state of your cargo. So for example, you'll get things like:
+Elite Dangerous outputs "event" logs. There is no way to get the current state of your cargo. So for example, you'll get things like:
 
 * Got Shield Pattern Analysis
 * Discarded CNN Composites
