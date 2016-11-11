@@ -39,6 +39,7 @@ Then try again (just by running the setup.exe, it doesn't require any specific f
 ## Still doesn't work?
 
 try this command in an admin terminal : 
+
 `rundll32 %windir%\system32\dfshim.dll CleanOnlineAppCache`
 
 and try the uninstall/install again
