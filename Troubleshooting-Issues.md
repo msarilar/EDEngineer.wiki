@@ -4,7 +4,7 @@ As long as you did not delete the json file in `C:\Users\%USERNAME%\AppData\Loca
 
 # I lost all my favorites and filters!
 
-If you updated to 1.0.0.30, that's expected. Sorry but I had to! It was a one time only don't worry.
+If you updated to 1.0.0.30, that's expected. Sorry but I had to! It was a one time only don't worry. I pushed a patch that tries to salvage your previous favorite/ignored blueprints, so you might not encounter the issue.
 
 # All I have is a black screen...
 
