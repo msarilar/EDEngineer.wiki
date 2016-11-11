@@ -2,6 +2,10 @@
 
 As long as you did not delete the json file in `C:\Users\%USERNAME%\AppData\Local\EDEngineer`, everything can be salvaged!
 
+# I lost all my favorites and filters!
+
+If you updated to 1.0.0.30, that's expected. Sorry but I had to! It was a one time only don't worry.
+
 # My cargo used to be good, but after updating some numbers are _slightly_ off
 
 Means I pushed a fix to handle some logs I did not handle before. Since the application reads all logs at every start, it will encounter these logs and interpret them. However, you probably manually fixed the number in the past ; but now it's not needed. Just revert the modification you did (by overriding the number to the correct value).
