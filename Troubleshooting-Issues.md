@@ -1,8 +1,12 @@
-## Did I lose my manual changes?
+# Did I lose my manual changes?
 
 As long as you did not delete the json file in `C:\Users\%USERNAME%\AppData\Local\EDEngineer`, everything can be salvaged!
 
-## My cargo used to be good, and now the numbers are completely messed up
+# My cargo used to be good, but after updating some numbers are _slightly_ off
+
+Means I pushed a fix to handle some logs I did not handle before. Since the application reads all logs at every start, it will encounter these logs and interpret them. However, you probably manually fixed the number in the past ; but now it's not needed. Just revert the modification you did (by overriding the number to the correct value).
+
+# My cargo used to be good, and now the numbers are completely messed up
 
 * Make sure the application points to the right folder. The path where the application looks is written in dark cyan at the bottom right of the window. The directory should contain plenty of files with names like `Journal.161030193855.01.log`. The folder is usually `C:\Users\%USERNAME%\Saved Games\Frontier Developments\Elite Dangerous` but it can vary if your install is custom (on a secondary SSD for instance).
 * Take a look at the content of `C:\Users\%USERNAME%\AppData\Local\EDEngineer`. It should contain a file `manualChanges.{Your Commander Name}.json`. For example, in the game I am `CMDR Hg` so my file is `manualChanges.Hg.json`. If your file is called something else like `manualChanges.Default.json`:
@@ -13,10 +17,32 @@ As long as you did not delete the json file in `C:\Users\%USERNAME%\AppData\Loca
     * In this line, you'll see something like `"Commander":"Hg"`. Here, `Hg` is the name I should use to replace the `Default` in the manual changes file. 
     * To recap, we renamed `manualChanges.Default.json` to `manualChanges.Hg.json`
 
-## I can't see the application after starting it, but it seems to run (there's an icon in the tasktray)
+# I can't see the application after starting it, but it seems to run (there's an icon in the tasktray)
 
 * Windows Key combined with Arrows (Left, Right, Up, Down) can move it from hidden places. You might have to combine these with Shift key (like Windows Key + Shift + Left) if that doesn't do it.
 
 Or:
 
 * Shift rightclick the icon in the taskbar and click "move", then use arrow keys
+
+# Whenever I try to install, I got some messed up error that doesn't seem to come from the application itself
+
+## First
+
+Make sure in the task manager:
+
+* The application is not running
+* Any "ClickOnce" process is killed
+* Any "SmartScreen" process is killed
+Then try again (just by running the setup.exe, it doesn't require any specific folder and the installation is handled by ClickOnce).
+
+## Still doesn't work?
+
+try this command in an admin terminal : 
+`rundll32 %windir%\system32\dfshim.dll CleanOnlineAppCache`
+
+and try the uninstall/install again
+
+## No luck heh
+
+Check the permissions on your user name folder. Something might be messed up. Otherwise open an issue here on GitHub!
