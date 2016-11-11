@@ -33,7 +33,7 @@ Or:
 
 * Shift rightclick the icon in the taskbar and click "move", then use arrow keys
 
-# Whenever I try to install, I got some messed up error that doesn't seem to come from the application itself
+# Whenever I try to install/update, I got some messed up error that doesn't seem to come from the application itself
 
 ## First
 
