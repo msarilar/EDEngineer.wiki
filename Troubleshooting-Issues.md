@@ -27,6 +27,10 @@ Means I pushed a fix to handle some logs I did not handle before. Since the appl
 
 # I can't see the application after starting it, but it seems to run (there's an icon in the tasktray)
 
+* Try the commands in the task tray (Lock/Unlock Window and Reset Window Position)
+
+Or:
+
 * Windows Key combined with Arrows (Left, Right, Up, Down) can move it from hidden places. You might have to combine these with Shift key (like Windows Key + Shift + Left) if that doesn't do it.
 
 Or:
