@@ -12,3 +12,11 @@ As long as you did not delete the json file in `C:\Users\%USERNAME%\AppData\Loca
     * Look for a line containing `"event":"LoadGame"` (should be the second line). If the file doesn't contain such line, try another one.
     * In this line, you'll see something like `"Commander":"Hg"`. Here, `Hg` is the name I should use to replace the `Default` in the manual changes file. 
     * To recap, we renamed `manualChanges.Default.json` to `manualChanges.Hg.json`
+
+## I can't see the application after starting it, but it seems to run (there's an icon in the tasktray)
+
+* Windows Key combined with Arrows (Left, Right, Up, Down) can move it from hidden places. You might have to combine these with Shift key (like Windows Key + Shift + Left) if that doesn't do it.
+
+Or:
+
+* Shift rightclick the icon in the taskbar and click "move", then use arrow keys
