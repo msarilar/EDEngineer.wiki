@@ -1,4 +1,4 @@
-[https://github.com/msarilar/EDEngineer/issues/58](EDEngineer can't find my logs and the ingredients list isn't populated)
+[EDEngineer can't find my logs and the ingredients list isn't populated](https://github.com/msarilar/EDEngineer/issues/58)
 
 # Did I lose my manual changes?
 
