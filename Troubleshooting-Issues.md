@@ -1,3 +1,5 @@
+[https://github.com/msarilar/EDEngineer/issues/58](EDEngineer can't find my logs and the ingredients list isn't populated)
+
 # Did I lose my manual changes?
 
 As long as you did not delete the json file in `C:\Users\%USERNAME%\AppData\Local\EDEngineer`, everything can be salvaged!
