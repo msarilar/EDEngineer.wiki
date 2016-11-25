@@ -142,3 +142,35 @@
 			<Count>8</Count>
 		</item>
 	</root>
+	
+
+### `/{Commander}/operations` : all the operation events of the requested commander
+### `/{Commander}/operations?last={time}` : all the operation events of the requested commander that happened after the requested time
+
+`{time}` parameter is expected to be ISO8601 compliant, for example `2016-11-13T20:48:32Z`
+
+#### Sample Json:
+
+	[
+	  {
+		"Timestamp": "2016-10-25T17:30:59Z",
+		"JournalOperation": {
+		  "DataName": "Decoded Emission Data",
+		  "Size": -20,
+		  "JournalEvent": "MaterialDiscarded"
+		}
+	  }
+	]
+
+#### Sample Xml:
+
+	<root>
+		<item>
+			<Timestamp>2016-10-25T17:30:59Z</Timestamp>
+			<JournalOperation>
+				<DataName>Decoded Emission Data</DataName>
+				<Size>-20</Size>
+				<JournalEvent>MaterialDiscarded</JournalEvent>
+			</JournalOperation>
+		</item>
+	</root>
