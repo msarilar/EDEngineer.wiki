@@ -114,3 +114,29 @@
 	<root>
 		<item>Hg</item>
 	</root>
+	
+
+## Commander Data
+
+### `/{Commander}/cargo` : all the cargo of the requested commander
+### `/{Commander}/materials` : all the materials of the requested commander
+### `/{Commander}/data` : all the data of the requested commander
+### `/{Commander}/commodities` : all the commodities of the requested commander
+
+#### Sample Json:
+
+	[
+	  {
+		"Kind": "Data",
+		"Name": "Aberrant Shield Pattern Analysis",
+		"Count": 29
+	  }
+	]
+	
+	<root>
+		<item>
+			<Kind>Material</Kind>
+			<Name>Heat Conduction Wiring</Name>
+			<Count>8</Count>
+		</item>
+	</root>
