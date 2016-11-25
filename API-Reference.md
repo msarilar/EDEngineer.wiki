@@ -6,7 +6,7 @@
     * specified in the extension (`.json`, `.xml`, `.csv`)
     * otherwise, in the `accept` header of the request (the extension overrides that parameter)
 * 404 Not Found:
-    * a page not found will yield you a 404
+    * an unknown route will yield you a 404
     * if you try to access the data of a commander that doesn't exist, you'll get a 404
 * 400 Bad Request:
     * if you request a file format not supported when specifying it via the extension
