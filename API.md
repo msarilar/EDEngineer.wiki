@@ -9,6 +9,7 @@ Every call to the API can include information about the expected format:
 `/ingredients` : all the ingredients used in blueprints in an array
 
 Sample Json:
+
 	[{
 	  "Name": "Aberrant Shield Pattern Analysis",
 	  "Rarity": "Rare",
@@ -21,6 +22,7 @@ Sample Json:
 	}]
 
 Sample Xml:
+
 	<root>
 	  <item>
 		<Name>Aberrant Shield Pattern Analysis</Name>
@@ -35,6 +37,7 @@ Sample Xml:
 `/blueprints` : exhaustive list of blueprints and their ingredients
 
 Sample Json:
+
 	[
 	  {
 		"Type": "Plasma Accelerator",
@@ -67,6 +70,7 @@ Sample Json:
 	]
 	
 Sample Xml:
+
 	<root>
 		<item>
 			<Type>Plasma Accelerator</Type>
@@ -95,9 +99,11 @@ Sample Xml:
 `/commanders` : list of all available commanders on this computer
 
 Sample Json:
+
 	["Hg"]
 	
 Sample Xml:
+
 	<root>
 		<item>Hg</item>
 	</root>
