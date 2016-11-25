@@ -133,6 +133,8 @@
 	  }
 	]
 	
+#### Sample Xml:
+	
 	<root>
 		<item>
 			<Kind>Material</Kind>
