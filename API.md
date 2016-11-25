@@ -1,3 +1,5 @@
+**[API Reference](https://github.com/msarilar/EDEngineer/wiki/API-Reference)**
+
 ## How to launch the API
 
 The API server is disabled by default. You need to launch it via the task tray icon :
