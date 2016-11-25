@@ -6,9 +6,9 @@ Every call to the API can include information about the expected format:
 
 ## Reference Data
 
-`/ingredients` : all the ingredients used in blueprints in an array
+### `/ingredients` : all the ingredients used in blueprints in an array
 
-Sample Json:
+#### Sample Json:
 
 	[{
 	  "Name": "Aberrant Shield Pattern Analysis",
@@ -21,7 +21,7 @@ Sample Json:
 	  ]
 	}]
 
-Sample Xml:
+#### Sample Xml:
 
 	<root>
 	  <item>
@@ -34,9 +34,9 @@ Sample Xml:
 	  </item>
 	</root>
 
-`/blueprints` : exhaustive list of blueprints and their ingredients
+### `/blueprints` : exhaustive list of blueprints and their ingredients
 
-Sample Json:
+#### Sample Json:
 
 	[
 	  {
@@ -69,7 +69,7 @@ Sample Json:
 	  }
 	]
 	
-Sample Xml:
+#### Sample Xml:
 
 	<root>
 		<item>
@@ -96,13 +96,13 @@ Sample Xml:
 		</item>
 	<root>
 	
-`/commanders` : list of all available commanders on this computer
+### `/commanders` : list of all available commanders on this computer
 
-Sample Json:
+#### Sample Json:
 
 	["Hg"]
 	
-Sample Xml:
+#### Sample Xml:
 
 	<root>
 		<item>Hg</item>
