@@ -5,6 +5,9 @@
 * Every call to the API can include information about the expected format:
     * specified in the extension (`.json`, `.xml`, `.csv`)
     * otherwise, in the `accept` header of the request (the extension overrides that parameter)
+* Every call to the API can include the requested language in the query:
+	* `http://localhost:XXXX/{path}.{extension}?lang=de` will output the result in german
+	* use `/languages` route to get the list of available languages
 * 404 Not Found:
     * an unknown route will yield you a 404
     * if you try to access the data of a commander that doesn't exist, you'll get a 404
@@ -14,6 +17,36 @@
 
 
 ## Reference Data
+
+### `/languages` : all the languages available and their information (translation progress for example)
+
+### Sample Json:
+
+	{
+		"en": {
+			"TwoLetterISOLanguageName": "en",
+			"Name": "English",
+			"Ready": true,
+			"Progress": 100.0,
+			"NotReadyWarning": "This translation is incomplete ! If you select it, only parts of the application will be translated. Everything that hasn't been translated yet will be displayed in English."
+		}
+	}
+	
+### Sample Xml:
+
+	<root>
+		<item>
+			<en>
+				<TwoLetterISOLanguageName>en</TwoLetterISOLanguageName>
+				<Name>English</Name>
+				<Ready>true</Ready>
+				<Progress>100</Progress>
+				<NotReadyWarning>
+					This translation is incomplete ! If you select it, only parts of the application will be translated. Everything that hasn't been translated yet will be displayed in English.
+				</NotReadyWarning>
+			</en>
+		</item>
+	</root>
 
 ### `/ingredients` : all the ingredients used in blueprints in an array
 
