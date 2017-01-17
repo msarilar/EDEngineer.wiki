@@ -58,6 +58,10 @@ try this command in an admin terminal :
 
 and try the uninstall/install again
 
-## No luck heh
+## One last thing
+
+might want to make sure the application isn't visible in the "add/remove programs" window (and uninstalling it if it is) and check this answer on SO : http://stackoverflow.com/a/21427009/1054649
+
+## No luck heh?
 
 Check the permissions on your user name folder. Something might be messed up. Otherwise open an issue here on GitHub!
