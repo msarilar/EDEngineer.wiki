@@ -60,4 +60,9 @@ might want to make sure the application isn't visible in the "add/remove program
 
 ## No luck heh?
 
+Might be this is related to IE settings:
+http://feedback.veodin.com/knowledgebase/articles/52576-installation-fails-with-error-message-urldownload
+
+Or:
+
 Check the permissions on your user name folder. Something might be messed up. Otherwise open an issue here on GitHub!
