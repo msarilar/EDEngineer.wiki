@@ -1,5 +1,37 @@
 [EDEngineer can't find my logs and the ingredients list isn't populated](https://github.com/msarilar/EDEngineer/issues/58)
 
+# Whenever I try to install/update, I got some messed up error that doesn't seem to come from the application itself
+
+## First
+
+Make sure in the task manager:
+
+* The application is not running
+* Any "ClickOnce" process is killed
+* Any "SmartScreen" process is killed
+Then try again (just by running the setup.exe, it doesn't require any specific folder and the installation is handled by ClickOnce).
+
+## Still doesn't work?
+
+try this command in an admin terminal : 
+
+`rundll32 %windir%\system32\dfshim.dll CleanOnlineAppCache`
+
+and try the uninstall/install again
+
+## One last thing
+
+might want to make sure the application isn't visible in the "add/remove programs" window (and uninstalling it if it is) and check this answer on SO : http://stackoverflow.com/a/21427009/1054649
+
+## No luck heh?
+
+Might be this is related to IE settings:
+http://feedback.veodin.com/knowledgebase/articles/52576-installation-fails-with-error-message-urldownload
+
+Or:
+
+Check the permissions on your user name folder. Something might be messed up. Otherwise open an issue here on GitHub!
+
 # Did I lose my manual changes?
 
 As long as you did not delete the json file in `C:\Users\%USERNAME%\AppData\[Local~Roaming]\EDEngineer`, everything can be salvaged!
@@ -34,35 +66,3 @@ Or:
 Or:
 
 * Shift rightclick the icon in the taskbar and click "move", then use arrow keys
-
-# Whenever I try to install/update, I got some messed up error that doesn't seem to come from the application itself
-
-## First
-
-Make sure in the task manager:
-
-* The application is not running
-* Any "ClickOnce" process is killed
-* Any "SmartScreen" process is killed
-Then try again (just by running the setup.exe, it doesn't require any specific folder and the installation is handled by ClickOnce).
-
-## Still doesn't work?
-
-try this command in an admin terminal : 
-
-`rundll32 %windir%\system32\dfshim.dll CleanOnlineAppCache`
-
-and try the uninstall/install again
-
-## One last thing
-
-might want to make sure the application isn't visible in the "add/remove programs" window (and uninstalling it if it is) and check this answer on SO : http://stackoverflow.com/a/21427009/1054649
-
-## No luck heh?
-
-Might be this is related to IE settings:
-http://feedback.veodin.com/knowledgebase/articles/52576-installation-fails-with-error-message-urldownload
-
-Or:
-
-Check the permissions on your user name folder. Something might be messed up. Otherwise open an issue here on GitHub!
