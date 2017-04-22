@@ -178,6 +178,34 @@
 		</item>
 	</root>
 	
+### `/{Commander}/shopping-list` : shopping list of the requested commander
+
+#### Sample Json:
+
+	[
+	   {
+		  "Blueprint":
+		  {
+			 "BlueprintName":"Short Range Blaster",
+			 "Type":"Plasma Accelerator",
+			 "Grade":4
+		  },
+		  "Count":1
+	   }
+	]
+	
+#### Sample Xml:
+
+	<root>
+	  <item>
+		<Blueprint>
+		  <BlueprintName>Short Range Blaster</BlueprintName>
+		  <Type>Plasma Accelerator</Type>
+		  <Grade>4</Grade>
+		</Blueprint>
+		<Count>1</Count>
+	  </item>
+	</root>
 
 ### `/{Commander}/operations` : all the operation events of the requested commander
 ### `/{Commander}/operations?last={time}` : all the operation events of the requested commander that happened after the requested time
