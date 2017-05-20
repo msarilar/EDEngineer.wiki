@@ -30,6 +30,10 @@ http://feedback.veodin.com/knowledgebase/articles/52576-installation-fails-with-
 
 Or:
 
+Try saving [this file](https://raw.githubusercontent.com/msarilar/EDEngineer/master/EDEngineer/releases/EDEngineer.application) (CTRL+S) and double clicking on it once it's downloaded.
+
+Or:
+
 Check the permissions on your user name folder. Something might be messed up. Otherwise open an issue here on GitHub!
 
 # Did I lose my manual changes?
