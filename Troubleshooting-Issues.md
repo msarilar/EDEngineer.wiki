@@ -36,6 +36,14 @@ Or:
 
 Check the permissions on your user name folder. Something might be messed up. Otherwise open an issue here on GitHub!
 
+# Windows doesn't let me install the application because of security settings
+
+Change "HKLM\SOFTWARE\MICROSOFT\.NETFramework\Security\TrustManager‌​\PromptingLevel\Inte‌​rnet" to Enabled
+
+via
+
+https://superuser.com/questions/1252575/unable-to-install-clickonce-application-due-to-security-settings-windows-10
+
 # Did I lose my manual changes?
 
 As long as you did not delete the json file in `C:\Users\%USERNAME%\AppData\[Local~Roaming]\EDEngineer`, everything can be salvaged!
