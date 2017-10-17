@@ -21,4 +21,4 @@ It can be okay to leave it `null` if you do not intend to translate a specific t
 
 Pull Requests are welcome (you can edit the file in your browser and submit one if you don't want to use `git`).
 
-Example of a localization Pull Request: #254
+Example of a localization Pull Request: https://github.com/msarilar/EDEngineer/pull/254/files
