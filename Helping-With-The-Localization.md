@@ -20,3 +20,5 @@ In this case the user will see `Antriebselemente` if he picked german. On the ot
 It can be okay to leave it `null` if you do not intend to translate a specific text.
 
 Pull Requests are welcome (you can edit the file in your browser and submit one if you don't want to use `git`).
+
+Example of a localization Pull Request: #254
