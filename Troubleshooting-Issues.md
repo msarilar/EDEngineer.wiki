@@ -4,6 +4,10 @@
 
 ## First
 
+Save the file at https://raw.githubusercontent.com/msarilar/EDEngineer/master/EDEngineer/releases/EDEngineer.application (open in a new tab then ctrl+S somewhere on your computer) and then open that file (file extension must be `.application`).
+
+## If that doesn't work
+
 Make sure in the task manager:
 
 * The application is not running
