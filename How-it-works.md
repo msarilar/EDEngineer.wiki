@@ -23,4 +23,4 @@ After that, the software will listen to logs outputted by the game and apply the
 
 ## Further technical reading
 
-That technique of logging events mutating a state is called Event Sourcing. It's a design that has tons of advantages but comes with some slight inconveniences (especially if it's introduced midway in your product lifecycle). You can find more about it on the internet, I recommend Jérémie Chassaing [coding's blog](http://thinkbeforecoding.com/)!
+That technique of logging events with a state being an aggregated projection of these events is called Event Sourcing. It's a design that has tons of advantages but comes with some slight inconveniences (especially if it's introduced midway in your product lifecycle). You can find more about it on the internet, I recommend Jérémie Chassaing [coding's blog](http://thinkbeforecoding.com/)!
