@@ -6,6 +6,15 @@
 
 Save the file at https://raw.githubusercontent.com/msarilar/EDEngineer/master/EDEngineer/releases/EDEngineer.application (open in a new tab then ctrl+S somewhere on your computer) and then open that file (file extension must be `.application`).
 
+## Still doesn't work?
+
+Try to go in this folder :
+C:\Users\%USERNAME%\AppData\Local\Apps\2.0
+
+then navigate until you find a manifests folder. delete any file in there that starts with eden..
+
+then install using the setup https://cdn.rawgit.com/msarilar/EDEngineer/master/EDEngineer/releases/setup.exe
+
 ## If that doesn't work
 
 Make sure in the task manager:
