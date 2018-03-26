@@ -4,7 +4,8 @@
 
 * Localization file is here : https://github.com/msarilar/EDEngineer/blob/master/EDEngineer/Resources/Data/localization.json
 * If a translation is not provided for a given text, then the english version is used (which could be what you want in some case, no need to copy-paste the english text into your localization)
-* For instance, this is the brazilian localization PR : https://github.com/msarilar/EDEngineer/pull/268/files
+* Localization update example: this is an update of russian localization PR : https://github.com/msarilar/EDEngineer/pull/318/files
+* New language example: this is the brazilian localization PR : https://github.com/msarilar/EDEngineer/pull/268/files
 * Don't forget to create a pull request
 
 # Contributing to missing blueprints
