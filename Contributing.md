@@ -3,6 +3,7 @@
 1. First, verify that the blueprint actually exists in game (sometimes other sources can be wrong)
 2. Then update the blueprints file I curated for the application : https://github.com/msarilar/EDEngineer/blob/master/EDEngineer/Resources/Data/blueprints.json
 You'll see that it's a simple array of objects separated by commas, and they're pretty straightforward:
+
 `  {`
     `"Type": "Plasma Accelerator",`
     `"Name": "Short Range Blaster",`
