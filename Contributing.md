@@ -1,3 +1,11 @@
+# https://help.github.com/articles/editing-files-in-another-user-s-repository/
+
+# Contributing to localization
+
+* Localization file is here : https://github.com/msarilar/EDEngineer/blob/master/EDEngineer/Resources/Data/localization.json
+* If a translation is not provided for a given text, then the english version is used (which could be what you want in some case, no need to copy-paste the english text into your localization)
+* For instance, this is the brazilian localization PR : https://github.com/msarilar/EDEngineer/pull/268/files
+
 # Contributing to missing blueprints
 
 1. First, verify that the blueprint actually exists in game (sometimes other sources can be wrong)
@@ -42,4 +50,4 @@ You'll see that it's a simple array of objects separated by commas, and they're 
   }
 ```
 You just have to be careful with the names (ingredients, type, engineers) and use the exact same as other blueprints (same casing, no dashes etc..)
-3. Create a pull request (https://help.github.com/articles/editing-files-in-another-user-s-repository/)
+3. Create a pull request
