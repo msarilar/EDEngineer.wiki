@@ -1,6 +1,6 @@
 # [How to edit files in another user's repository](https://help.github.com/articles/editing-files-in-another-user-s-repository/)
 
-# Contributing to localization
+# [Contributing to localization](https://github.com/msarilar/EDEngineer/wiki/Helping-With-The-Localization)
 
 * Localization file is here : https://github.com/msarilar/EDEngineer/blob/master/EDEngineer/Resources/Data/localization.json
 * If a translation is not provided for a given text, then the english version is used (which could be what you want in some case, no need to copy-paste the english text into your localization)
