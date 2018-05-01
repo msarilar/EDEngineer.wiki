@@ -1,5 +1,9 @@
 [EDEngineer can't find my logs and the ingredients list isn't populated](https://github.com/msarilar/EDEngineer/issues/58)
 
+# Since Windows Update, EDEngineer doesn't launch
+
+See this : https://github.com/msarilar/EDEngineer/issues/371#issuecomment-385653808
+
 # Whenever I try to install/update, I got some messed up error that doesn't seem to come from the application itself
 
 ## First
