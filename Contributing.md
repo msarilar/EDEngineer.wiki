@@ -52,4 +52,7 @@ You'll see that it's a simple array of objects separated by commas, and they're 
   }
 ```
 You just have to be careful with the names (ingredients, type, engineers) and use the exact same as other blueprints (same casing, no dashes etc..)
-3. Create a pull request
+
+3. Make sure you do not use TABs (use spaces instead) and the indentation of the file is correct
+
+4. Create a pull request
