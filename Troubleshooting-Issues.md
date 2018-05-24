@@ -2,7 +2,7 @@
 
 # Since Windows April Update, EDEngineer doesn't launch
 
-See this : https://github.com/msarilar/EDEngineer/issues/371#issuecomment-385653808
+See this https://github.com/msarilar/EDEngineer/issues/371#issuecomment-385653808 and this https://github.com/msarilar/EDEngineer/issues/390#issuecomment-386174152
 
 # Whenever I try to install/update, I got some messed up error that doesn't seem to come from the application itself
 
