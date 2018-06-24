@@ -15,6 +15,29 @@
     * if you request a file format not supported when specifying it via the extension
     * if a parameter cannot be parsed
 
+# PATCH
+
+It's possible to increase/decrease the shopping list using Coriolis GUIDs and a PATCH call to the shopping-list endpoint:
+
+```csharp
+var url = "http://localhost:44405/CommanderName/shopping-list";
+
+using(var client = new HttpClient())
+{
+	var method = new HttpMethod("PATCH");
+	var content = new MultipartFormDataContent();
+	content.Add(new StringContent("fe30a1a0-3644-4411-af1f-59bae0a565b9"), "uuid");
+	content.Add(new StringContent("1"), "size");
+	var request = new HttpRequestMessage(method, new Uri(url))
+	{
+		Content = content
+	};
+	
+	client.SendAsync(request); // HTTP204
+}
+```
+
+# GET
 
 ## Reference Data
 
