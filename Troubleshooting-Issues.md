@@ -55,7 +55,7 @@ Check the permissions on your user name folder. Something might be messed up. Ot
 
 # Windows doesn't let me install the application because of security settings
 
-Change "HKLM\SOFTWARE\MICROSOFT\.NETFramework\Security\TrustManager‌​\PromptingLevel\Inte‌​rnet" to Enabled
+Change "HKLM\SOFTWARE\MICROSOFT\\.NETFramework\Security\TrustManager‌​\PromptingLevel\Inte‌​rnet" to Enabled
 
 via
 
