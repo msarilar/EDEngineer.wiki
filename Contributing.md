@@ -8,6 +8,10 @@
 * New language example: this is the brazilian localization PR : https://github.com/msarilar/EDEngineer/pull/268/files
 * Don't forget to create a pull request
 
+# Build Dependencies
+
+* EDEngineer has a dependency on the [Windows 8.1 SDK](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/)
+
 # Contributing to missing blueprints
 
 1. First, verify that the blueprint actually exists in game (sometimes other sources can be wrong)
