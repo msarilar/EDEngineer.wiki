@@ -15,7 +15,7 @@ You will find the available languages on top and then blocks like this one:
 
 Whenever `Propulsion Elements` is supposed to be displayed in the UI, EDEngineer will translate it according to the selected language.
 
-In this case the user will see `Antriebselemente` if he picked german. On the other hand, the text won't be translated if he selected french as the translation is `null` (note: *not* `"null"`).
+In this case the user will see `Antriebselemente` if they picked German. On the other hand, the text won't be translated if they selected French as the translation is `null` (note: *not* `"null"`).
 
 It can be okay to leave it `null` if you do not intend to translate a specific text.
 
